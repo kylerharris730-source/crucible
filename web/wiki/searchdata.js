@@ -124,6 +124,8 @@ window.WIKI_PAGES = [
 ["Natural Gas","materials/natural-gas.html","materials"],
 ["Natural Gas Flame","materials/natural-gas-flame.html","materials"],
 ["Ore Vein","materials/ore-vein.html","materials"],
+["Autumn Leaves","materials/autumn-leaves.html","materials"],
+["Pine Needles","materials/pine-needles.html","materials"],
 ["Multitool Mk I","items/multitool-mk-i.html","items"],
 ["Multitool Mk II","items/multitool-mk-ii.html","items"],
 ["Shot Module","items/shot-module.html","items"],
