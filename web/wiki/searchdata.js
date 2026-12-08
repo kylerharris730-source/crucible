@@ -336,6 +336,8 @@ window.WIKI_PAGES = [
 ["Pyre Seeker","items/pyre-seeker.html","items"],
 ["Red Thread","items/red-thread.html","items"],
 ["Swarm Launcher","items/swarm-launcher.html","items"],
+["Thermic Lance","items/thermic-lance.html","items"],
+["Frostfire Rod","items/frostfire-rod.html","items"],
 ["Hand","recipes/hand.html","recipes"],
 ["Bench","recipes/bench.html","recipes"],
 ["Anvil","recipes/anvil.html","recipes"],
