@@ -3,7 +3,7 @@
    wiki.css is the hand-written half; this half is derived. */
 .icon {
     background-image: url("icons.png");
-    background-size: 448px 644px;
+    background-size: 448px 672px;
 }
 .i1 { background-position: -0px -0px; }
 .i2 { background-position: -28px -0px; }
@@ -342,30 +342,49 @@
 .i337 { background-position: -392px -560px; }
 .i338 { background-position: -420px -560px; }
 .i339 { background-position: -0px -588px; }
-.c1 { background-position: -28px -588px; }
-.c2 { background-position: -56px -588px; }
-.c3 { background-position: -84px -588px; }
-.c4 { background-position: -112px -588px; }
-.c5 { background-position: -140px -588px; }
-.c6 { background-position: -168px -588px; }
-.c7 { background-position: -196px -588px; }
-.c8 { background-position: -224px -588px; }
-.c11 { background-position: -252px -588px; }
-.c12 { background-position: -280px -588px; }
-.c13 { background-position: -308px -588px; }
-.c14 { background-position: -336px -588px; }
-.c15 { background-position: -364px -588px; }
-.c16 { background-position: -392px -588px; }
-.c18 { background-position: -420px -588px; }
-.c19 { background-position: -0px -616px; }
-.c20 { background-position: -28px -616px; }
-.c21 { background-position: -56px -616px; }
-.c23 { background-position: -84px -616px; }
-.c25 { background-position: -112px -616px; }
-.c26 { background-position: -140px -616px; }
-.c27 { background-position: -168px -616px; }
-.c28 { background-position: -196px -616px; }
-.c29 { background-position: -224px -616px; }
-.c32 { background-position: -252px -616px; }
-.c33 { background-position: -280px -616px; }
-.c34 { background-position: -308px -616px; }
+.i340 { background-position: -28px -588px; }
+.i341 { background-position: -56px -588px; }
+.i342 { background-position: -84px -588px; }
+.i343 { background-position: -112px -588px; }
+.i344 { background-position: -140px -588px; }
+.i345 { background-position: -168px -588px; }
+.i346 { background-position: -196px -588px; }
+.i347 { background-position: -224px -588px; }
+.i348 { background-position: -252px -588px; }
+.i349 { background-position: -280px -588px; }
+.i350 { background-position: -308px -588px; }
+.i351 { background-position: -336px -588px; }
+.i352 { background-position: -364px -588px; }
+.i353 { background-position: -392px -588px; }
+.i354 { background-position: -420px -588px; }
+.i355 { background-position: -0px -616px; }
+.i356 { background-position: -28px -616px; }
+.i357 { background-position: -56px -616px; }
+.i358 { background-position: -84px -616px; }
+.c1 { background-position: -112px -616px; }
+.c2 { background-position: -140px -616px; }
+.c3 { background-position: -168px -616px; }
+.c4 { background-position: -196px -616px; }
+.c5 { background-position: -224px -616px; }
+.c6 { background-position: -252px -616px; }
+.c7 { background-position: -280px -616px; }
+.c8 { background-position: -308px -616px; }
+.c11 { background-position: -336px -616px; }
+.c12 { background-position: -364px -616px; }
+.c13 { background-position: -392px -616px; }
+.c14 { background-position: -420px -616px; }
+.c15 { background-position: -0px -644px; }
+.c16 { background-position: -28px -644px; }
+.c18 { background-position: -56px -644px; }
+.c19 { background-position: -84px -644px; }
+.c20 { background-position: -112px -644px; }
+.c21 { background-position: -140px -644px; }
+.c23 { background-position: -168px -644px; }
+.c25 { background-position: -196px -644px; }
+.c26 { background-position: -224px -644px; }
+.c27 { background-position: -252px -644px; }
+.c28 { background-position: -280px -644px; }
+.c29 { background-position: -308px -644px; }
+.c32 { background-position: -336px -644px; }
+.c33 { background-position: -364px -644px; }
+.c34 { background-position: -392px -644px; }

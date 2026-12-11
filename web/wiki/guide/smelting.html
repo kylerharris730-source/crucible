@@ -26,7 +26,7 @@
 <main>
 <h1>Ore into bars</h1>
 <p class="lede">Match ore with a fuel that burns hot enough.</p>
-<p>Ore melts when it gets hot enough. Let the melt cool and it sets as metal. There is no furnace menu or progress bar, so check the ore's melting point and the temperature of your fire before you start.</p>
+<p>Ore melts when it gets hot enough. Let the melt cool and it sets as metal. There is no furnace menu or progress bar, so check the ore's melting point and the temperature of your heat source before you start. The easiest heat source is a <a href="#burners">burner</a>.</p>
 <h2>You will need</h2>
 <ul>
 <li>Ore</li>
@@ -40,6 +40,22 @@
 <li><strong>Let the molten metal collect.</strong> It flows like any other liquid. Close off tunnels and gaps before you light the fire.</li>
 <li><strong>Wait for it to cool, then mine the solid metal.</strong> The melt can keep flowing after the fire goes out because it sets below its melting point.</li>
 </ol>
+<h2>Burners</h2>
+<p>A burner is a furnace you place. Load it with coal, fuel or coke and it holds a field in front of it at that fuel's burning temperature for as long as the hopper lasts. Unlike a buried coal fire, it spends its fuel on the field rather than on itself.</p>
+<div class="tablewrap"><table><thead>
+<tr><th>Burner</th><th>Made from</th><th>Field</th><th>Burns</th></tr>
+</thead><tbody>
+<tr><td><a href="../devices/burner-mk-i.html">Burner Mk I</a></td><td>30 Stone, 10 Coal at the Bench</td><td>14 wide, 16 deep</td><td>1 every 4 s</td></tr>
+<tr><td><a href="../devices/burner-mk-ii.html">Burner Mk II</a></td><td>40 Copper, 12 Ceramic at the Anvil</td><td>26 wide, 26 deep</td><td>1 every 1.5 s</td></tr>
+<tr><td><a href="../devices/burner-mk-iii.html">Burner Mk III</a></td><td>40 Steel, 30 Ceramic at the Blast Furnace</td><td>42 wide, 40 deep</td><td>2 a second</td></tr>
+</tbody></table></div>
+<ol>
+<li><strong>Dig a bowl and line it with <a href="../materials/ceramic.html">Ceramic</a>.</strong> The burner heats every cell in its zone evenly, walls included, so anything in the zone gets as hot as the ore. Ceramic never melts. Stone in the zone of a coke burner turns to lava.</li>
+<li><strong>Fill the bowl with ore and place the burner above it, aimed down.</strong></li>
+<li><strong>Right-click the burner with fuel in your hand.</strong> Coal is enough for tin, gold and copper. Iron needs Fuel. Titanium and tungsten need Coke.</li>
+<li><strong>Wait, then take the hopper back</strong> (right-click with empty hands) and let the metal set.</li>
+</ol>
+<p>A burner also takes fuel touching any side except the one it burns through, so a Spout or Placer can keep it fed. A spark turns it on or off: wire a Thermocouple to it for a thermostat. Lower its "heat to" setting to hold the field cooler than the fuel burns, for example to make coke.</p>
 <h2>Ore temperatures</h2>
 <div class="tablewrap"><table><thead>
 <tr><th>Ore</th><th>Melts at</th><th>Becomes</th><th>Sets below</th></tr>
@@ -73,7 +89,7 @@
 <footer>
 <p>Reference data comes from the game&rsquo;s tables. Guides are
 written separately.</p>
-<p class="stamp">Built from <code>22cfc42e12b7</code> &middot; Cinderlift 0.7.0.49 &middot; <a href="../../index.html">the game</a></p>
+<p class="stamp">Built from <code>6ca718e57aa6</code> &middot; Cinderlift 0.7.0.55+dirty &middot; <a href="../../index.html">the game</a></p>
 </footer>
 </body>
 </html>

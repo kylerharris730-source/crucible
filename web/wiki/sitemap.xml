@@ -752,7 +752,7 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://cinderlift.com/wiki/items/garlic-field-chip.html</loc>
+    <loc>https://cinderlift.com/wiki/items/static-ward-chip.html</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -760,15 +760,15 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://cinderlift.com/wiki/items/garlic-accessory.html</loc>
+    <loc>https://cinderlift.com/wiki/items/static-ward.html</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://cinderlift.com/wiki/items/overload-accessory.html</loc>
+    <loc>https://cinderlift.com/wiki/items/overclock-ring.html</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://cinderlift.com/wiki/items/twin-accessory.html</loc>
+    <loc>https://cinderlift.com/wiki/items/twin-coil.html</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -1360,6 +1360,82 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://cinderlift.com/wiki/items/condenser.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/chitin-cleaver.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/ichor-edge.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/widowsilk-blade.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/rimefang.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/cinderbrand.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/pyre-greatsword.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/redline-coil.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/digger-s-band.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/gill-charm.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/lodestone.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/barrow-giant-egg.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/gravel-brute-egg.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/gloom-stalker-egg.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/cinder-tyrant-egg.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/burner-mk-i.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/burner-mk-ii.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/burner-mk-iii.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/items/heartstone.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://cinderlift.com/wiki/items/</loc>
     <changefreq>weekly</changefreq>
   </url>
@@ -1580,6 +1656,26 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://cinderlift.com/wiki/creatures/unseen-blade.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/creatures/barrow-giant.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/creatures/gravel-brute.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/creatures/gloom-stalker.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/creatures/cinder-tyrant.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://cinderlift.com/wiki/creatures/</loc>
     <changefreq>weekly</changefreq>
   </url>
@@ -1692,6 +1788,22 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://cinderlift.com/wiki/devices/condenser.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/devices/burner-mk-i.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/devices/burner-mk-ii.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/devices/burner-mk-iii.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://cinderlift.com/wiki/devices/</loc>
     <changefreq>weekly</changefreq>
   </url>
@@ -1729,6 +1841,10 @@
   </url>
   <url>
     <loc>https://cinderlift.com/wiki/guide/fighting.html</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://cinderlift.com/wiki/guide/loading-weapons.html</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
